@@ -1,0 +1,10 @@
+issuer: https://token.actions.githubusercontent.com
+subject: repo:jamestelfer@792299/telegold@1318213032:environment:release
+claim_pattern:
+  ref: '^refs/tags/v.*$'
+
+permissions:
+  contents: write
+
+repositories:
+  - telegold
